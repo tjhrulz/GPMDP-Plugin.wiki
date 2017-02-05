@@ -1,4 +1,22 @@
-##Full list of supported measure and bang types  
+##Full list of PlayerInfo types for measures
+Title - String  
+Artist - String  
+Album - String  
+Cover - Path  
+CoverWebAddress - String  
+Position - String  
+Duration - String  
+Progress - Percent (Double) MaxValue: 100  
+Repeat - 0, 1 or 2  
+Shuffle - 0 or 1  
+Rating -1, 0, or 1  
+Volume - Percent (Integer) MaxValue: 100  
+Lyrics - String (Null while loading lyrics)  
+ThemeType - 0 for light, 1 for dark  
+ThemeColor - Comma Seperated RGB Value  
+State - 0, 1, 2  
+Status - -1, 0, 1, 2  
+
 ###MEASURE TYPES
 **Title, Artist, Album** - String of current playing songs info, blank if no info    
 **Cover** - String of the path where the current album art is downloaded to, set attribute CoverPath to define where to download it, set attribute DefaultPath to set what image to show while waiting for the album art to download   
