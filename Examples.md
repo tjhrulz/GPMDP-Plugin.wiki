@@ -1,3 +1,5 @@
+#This repo also includes a skin which can be used as an example, it can be found [here](https://github.com/tjhrulz/GPMDP-Plugin/tree/GPMDP/GPMDPSkin)
+
 ###Example of how to get the title of the current song, if GPMDP has no song selected or it is closed it will be a blank string.  
 [MeasureTitle]  
 Measure=Plugin  
