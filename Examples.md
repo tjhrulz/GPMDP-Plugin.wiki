@@ -1,5 +1,36 @@
 #This repo also includes a skin which can be used as an example, it can be found [here](https://github.com/tjhrulz/GPMDP-Plugin/tree/GPMDP/GPMDPSkin)
 
+##Bangs
+####Note replace AnyGPMDPPluginMeasure these bangs with any of the the measures in your rainmeter skin that are a GPMDPPlugin measure
+###Go to beginning of current song/go to previous song
+[!CommandMeasure AnyGPMDPPluginMeasure "Previous"]  
+###Toggle playing and pausing
+[!CommandMeasure AnyGPMDPPluginMeasure "PlayPause"]  
+###Go to next song
+[!CommandMeasure AnyGPMDPPluginMeasure "Next"]  
+###Toggle repeat order is No repeat -> Repeat all -> Repeat one
+[!CommandMeasure AnyGPMDPPluginMeasure "Repeat"]  
+###Toggle shuffle
+[!CommandMeasure AnyGPMDPPluginMeasure "Shuffle"]  
+###Toggle thumbs up
+[!CommandMeasure AnyGPMDPPluginMeasure "ToggleThumbsUp"] 
+###Toggle thumbs down
+[!CommandMeasure AnyGPMDPPluginMeasure "ToggleThumbsDown"] 
+###Set the rating to a specific state, 1 is up, 0 is no rating, -1 is thumbs down
+[!CommandMeasure AnyGPMDPPluginMeasure "SetRating -1"] 
+###Set the song to a specific time (in percent)
+[!CommandMeasure AnyGPMDPPluginMeasure "SetPosition 50"]  
+###Set the song to a relative time (in percent)
+[!CommandMeasure AnyGPMDPPluginMeasure "SetPosition +5"] 
+###Set volume to a specific percent
+[!CommandMeasure AnyGPMDPPluginMeasure "SetVolume 50"]  
+###Set volume to a relative percent
+[!CommandMeasure AnyGPMDPPluginMeasure "SetVolume -5"]  
+###Command to send a keycode to GPMDP, if wrong or blank GPMDP will make a new keycode
+[!CommandMeasure AnyGPMDPPluginMeasure "keycode 0000"] 
+  
+
+##Measures
 ###Example of how to get the title of the current song, if GPMDP has no song selected or it is closed it will be a blank string.  
 [MeasureTitle]  
 Measure=Plugin  
