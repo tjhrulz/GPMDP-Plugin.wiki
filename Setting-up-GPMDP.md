@@ -2,7 +2,7 @@
   
 **If you have not already download and install Google Play Music Desktop Player from [here](https://www.googleplaymusicdesktopplayer.com/)**  
   
-**Next launch GPMDP, in the top right is a hamburger menu. Click on it.**  
+**Launch GPMDP, in the top right is a hamburger menu. Click on it.**  
 ![Step 1 of 6](https://raw.githubusercontent.com/tjhrulz/GPMDP-Plugin/GPMDP/Wiki-Images/Step1.png)  
   
 **In the side panel that slides out towards the bottom of the list is desktop settings. Click on it.**  
@@ -18,8 +18,9 @@
 ![Step 5a of 6](https://raw.githubusercontent.com/tjhrulz/GPMDP-Plugin/GPMDP/Wiki-Images/Step5a.png)
 ![Step 5b of 6](https://raw.githubusercontent.com/tjhrulz/GPMDP-Plugin/GPMDP/Wiki-Images/Step5b.png)  
   
-**A keycode should now appear in GPMDP (If not click on a control or the refresh button and it will), enter this code in the included authorization skin. If your skin did not come with an authorization skin feel free to download one from the releases tab**  
-![Step 6a of 6](https://raw.githubusercontent.com/tjhrulz/GPMDP-Plugin/GPMDP/Wiki-Images/Step6a.png)
+**A keycode should now appear in GPMDP (If not click on a control or the refresh button and it will), enter this code in the included authorization skin.**  
+![Step 6a of 6](https://raw.githubusercontent.com/tjhrulz/GPMDP-Plugin/GPMDP/Wiki-Images/Step6a.png)  
+**The input box on the authorization skin should look something like this. If your skin did not come with an authorization skin feel free to download one from the releases tab**  
 ![Step 6b of 6](https://raw.githubusercontent.com/tjhrulz/GPMDP-Plugin/GPMDP/Wiki-Images/Step6b.png)  
   
   
