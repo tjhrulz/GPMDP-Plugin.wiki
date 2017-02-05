@@ -24,4 +24,5 @@
 ![Step 6b of 6](https://raw.githubusercontent.com/tjhrulz/GPMDP-Plugin/GPMDP/Wiki-Images/Step6b.png)  
   
   
-**You are now all set up, hurray! You should not ever need to enter a pin code again unless you delete your rainmeter.data file**
+**You are now all set up, hurray! You should not ever need to enter a pin code again unless you delete your rainmeter.data file**  
+**If you are still having issues see the FAQ [here](https://github.com/tjhrulz/GPMDP-Plugin/wiki/Troubleshooting)**
