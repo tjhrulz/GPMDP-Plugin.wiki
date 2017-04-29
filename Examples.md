@@ -27,8 +27,12 @@
 [!CommandMeasure AnyGPMDPPluginMeasure "SetVolume 50"]  
 ### Set volume to a relative percent
 [!CommandMeasure AnyGPMDPPluginMeasure "SetVolume -5"]  
-### Command to send a keycode to GPMDP, if wrong or blank GPMDP will make a new keycode
-[!CommandMeasure AnyGPMDPPluginMeasure "keycode 0000"] 
+### Open GPMDP
+[!CommandMeasure AnyGPMDPPluginMeasure "OpenPlayer"]  
+### Close GPMDP
+[!CommandMeasure AnyGPMDPPluginMeasure "ClosePlayer"]  
+### Toggle GPMDP
+[!CommandMeasure AnyGPMDPPluginMeasure "TogglePlayer"]  
   
 
 ## Measures
