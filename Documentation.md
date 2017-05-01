@@ -40,7 +40,7 @@ Status - -1, 0, 1, 2
 **ConnectionStatus** or **Status** - Integer status of the connection to GPMDP, -1 is plugin has not finished initializing and will become 0-2 in a moment, 0 is disconnected, 1 is connected but without remote control access, 2 is full connection   
 
 ### BANGS
-**SetPosition ##.####** - Where ##.#### is a Double between 0-100. Sets the what percent of the way through the song the song is. 
+**SetPosition ##.####** - Where ##.#### is a Double between 0-100. Sets the what percent of the way through the song the song is.  Add + or - in front to set the position relatively  
 **SetVolume ###** - Where ### is a Integer beween 0-100, add + or - in front to set the volume relatively
 **Note** this and Progress just started supporting double's instead of int, if you need an int or are having issues contact me.   
 **Previous, PlayPause, Next** - Self explanitory, note previous set the song back to the start before going back to the previous song, PlayPause is a toggle and there is not currently a play or pause that just does that if it is requested in the future I could add this but GPMDP does not support it  
